@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Lakshmi Narayan Mandir</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Noto+Sans+Devanagari:wght@300;400;500;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --maroon:   #6B0F1A;
+      --maroon2:  #8B1A1A;
+      --saffron:  #FF9933;
+      --gold:     #D4AF37;
+      --gold2:    #C8960C;
+      --cream:    #FFF8E7;
+      --cream2:   #FDF3DC;
+      --text-dark:#2C1810;
+      --text-mid: #5C3317;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--text-dark);
+      font-family: 'Cormorant Garamond', serif;
+      overflow-x: hidden;
+    }
+
+    /* ── SCROLLBAR ─────────────────────────────── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--cream); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+    /* ── LANGUAGE GATE ─────────────────────────── */
+    #lang-gate {
+      position: fixed; inset: 0; z-index: 9999;
+      background: radial-gradient(ellipse at 50% 30%, #3a0a0a 0%, #1a0505 60%, #0d0202 100%);
+      display: flex; align-items: center; justify-content: center;
+      animation: gateIn .4s ease;
+    }
+    @keyframes gateIn { from { opacity:0 } to { opacity:1 } }
+    .gate-box {
+      text-align: center;
+      padding: 3rem 2.5rem;
+      position: relative;
+    }
+    .gate-om {
+      font-size: 5rem;
+      color: var(--gold);
+      line-height: 1;
+      animation: omPulse 3s ease-in-out infinite;
+      display: block;
+      margin-bottom: 1.5rem;
+      filter: drop-shadow(0 0 24px rgba(212,175,55,0.6));
+    }
+    @keyframes omPulse {
+      0%,100% { transform: scale(1); filter: drop-shadow(0 0 24px rgba(212,175,55,0.6)); }
+      50%      { transform: scale(1.06); filter: drop-shadow(0 0 40px rgba(212,175,55,0.9)); }
+    }
+    .gate-title-en {
+      font-family: 'Yeseva One', serif;
+      color: var(--gold);
+      font-size: 1.6rem;
+      letter-spacing: .04em;
+      margin-bottom: .25rem;
+    }
+    .gate-title-hi {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      color: #e8c870;
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-bottom: 2rem;
+    }
+    .gate-prompt {
+      font-family: 'Cormorant Garamond', serif;
+      color: rgba(255,255,255,0.55);
+      font-size: 1.05rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 1.8rem;
+    }
+    .gate-btns {
+      display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+    }
+    .gate-btn {
+      padding: .75rem 2.2rem;
+      border: 1.5px solid var(--gold);
+      color: var(--gold);
+      font-family: 'Yeseva One', serif;
+      font-size: 1rem;
+      letter-spacing: .08em;
+      background: transparent;
+      cursor: pointer;
+      border-radius: 2px;
+      transition: all .3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .gate-btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--gold);
+      transform: translateX(-101%);
+      transition: transform .3s ease;
+      z-index: -1;
+    }
+    .gate-btn:hover::before { transform: translateX(0); }
+    .gate-btn:hover { color: #1a0505; }
+    .gate-divider {
+      width: 120px; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1.5rem auto;
+    }
+    .gate-subtitle {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      color: rgba(255,248,231,.4);
+      font-size: .85rem;
+      letter-spacing: .1em;
+    }
+
+    /* ── MANDALA BG PATTERN ────────────────────── */
+    .mandala-bg {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='90' fill='none' stroke='%23D4AF37' stroke-width='.4' opacity='.15'/%3E%3Ccircle cx='100' cy='100' r='70' fill='none' stroke='%23D4AF37' stroke-width='.4' opacity='.15'/%3E%3Ccircle cx='100' cy='100' r='50' fill='none' stroke='%23D4AF37' stroke-width='.4' opacity='.15'/%3E%3Ccircle cx='100' cy='100' r='30' fill='none' stroke='%23D4AF37' stroke-width='.4' opacity='.15'/%3E%3Cline x1='10' y1='100' x2='190' y2='100' stroke='%23D4AF37' stroke-width='.4' opacity='.12'/%3E%3Cline x1='100' y1='10' x2='100' y2='190' stroke='%23D4AF37' stroke-width='.4' opacity='.12'/%3E%3Cline x1='25' y1='25' x2='175' y2='175' stroke='%23D4AF37' stroke-width='.3' opacity='.1'/%3E%3Cline x1='175' y1='25' x2='25' y2='175' stroke='%23D4AF37' stroke-width='.3' opacity='.1'/%3E%3C/svg%3E");
+    }
+
+    /* ── NAVBAR ────────────────────────────────── */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 1rem 2rem;
+      transition: all .4s ease;
+      background: transparent;
+    }
+    #navbar.scrolled {
+      background: rgba(107,15,26,0.96);
+      backdrop-filter: blur(12px);
+      padding: .65rem 2rem;
+      box-shadow: 0 2px 24px rgba(0,0,0,0.3);
+    }
+    .nav-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: 'Yeseva One', serif;
+      font-size: 1.1rem;
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: .06em;
+      line-height: 1.3;
+    }
+    .nav-logo span {
+      display: block;
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-weight: 600;
+      font-size: .75rem;
+      color: rgba(212,175,55,0.7);
+      letter-spacing: .04em;
+    }
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+      align-items: center;
+    }
+    .nav-links a {
+      color: rgba(255,248,231,0.85);
+      text-decoration: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      letter-spacing: .06em;
+      transition: color .2s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute; bottom: -3px; left: 0; right: 100%;
+      height: 1px; background: var(--gold);
+      transition: right .3s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { right: 0; }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--maroon) !important;
+      padding: .4rem 1.2rem;
+      border-radius: 2px;
+      font-weight: 600;
+      transition: background .2s !important;
+    }
+    .nav-cta:hover { background: #c8960c !important; }
+    .nav-cta::after { display: none !important; }
+    #hamburger {
+      display: none;
+      flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 4px;
+    }
+    #hamburger span {
+      width: 24px; height: 2px;
+      background: var(--gold);
+      transition: all .3s;
+      display: block;
+    }
+
+    /* ── HERO ──────────────────────────────────── */
+    #hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(160deg, rgba(107,15,26,0.92) 0%, rgba(26,5,5,0.88) 50%, rgba(107,15,26,0.85) 100%),
+        radial-gradient(ellipse 100% 80% at 50% 0%, #5c0f1a 0%, #1a0505 100%);
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+      padding: 6rem 1.5rem 3rem;
+    }
+    .hero-mandala {
+      position: absolute;
+      width: 700px; height: 700px;
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      opacity: .07;
+      animation: rotateSlow 80s linear infinite;
+    }
+    @keyframes rotateSlow { to { transform: translate(-50%,-50%) rotate(360deg); } }
+    .hero-content {
+      text-align: center;
+      position: relative; z-index: 2;
+      max-width: 800px;
+    }
+    .hero-om {
+      font-size: 4rem;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 1rem;
+      animation: fadeSlideDown .8s ease both;
+      filter: drop-shadow(0 0 20px rgba(212,175,55,0.5));
+    }
+    .hero-mandir-name {
+      font-family: 'Yeseva One', serif;
+      font-size: clamp(1.8rem, 5vw, 3.2rem);
+      color: var(--gold);
+      letter-spacing: .04em;
+      line-height: 1.2;
+      animation: fadeSlideDown .9s .1s ease both;
+    }
+    .hero-hi-name {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-weight: 600;
+      font-size: clamp(1.1rem, 3vw, 1.6rem);
+      color: #e8c870;
+      margin: .5rem 0 1.2rem;
+      animation: fadeSlideDown .9s .2s ease both;
+    }
+    .hero-divider {
+      width: 200px; height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1rem auto;
+      animation: fadeSlideDown .9s .3s ease both;
+    }
+    .hero-pandit {
+      font-family: 'IM Fell English', serif;
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      color: rgba(255,248,231,0.75);
+      font-style: italic;
+      margin-bottom: .4rem;
+      animation: fadeSlideDown .9s .35s ease both;
+    }
+    .hero-pandit-name {
+      font-family: 'Yeseva One', serif;
+      font-size: clamp(1.1rem, 2.8vw, 1.7rem);
+      color: var(--saffron);
+      letter-spacing: .05em;
+      animation: fadeSlideDown .9s .4s ease both;
+    }
+    .hero-tagline {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(.95rem, 2.2vw, 1.15rem);
+      color: rgba(255,248,231,0.6);
+      margin: 1.2rem 0 2rem;
+      font-style: italic;
+      letter-spacing: .04em;
+      animation: fadeSlideDown .9s .5s ease both;
+    }
+    .hero-btns {
+      display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+      animation: fadeSlideDown .9s .6s ease both;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--maroon);
+      padding: .8rem 2.2rem;
+      font-family: 'Yeseva One', serif;
+      font-size: 1rem;
+      letter-spacing: .06em;
+      border: none; cursor: pointer;
+      border-radius: 2px;
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: .5rem;
+      transition: all .3s;
+      box-shadow: 0 4px 20px rgba(212,175,55,0.3);
+    }
+    .btn-primary:hover {
+      background: var(--gold2);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(212,175,55,0.4);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--gold);
+      padding: .8rem 2.2rem;
+      font-family: 'Yeseva One', serif;
+      font-size: 1rem;
+      letter-spacing: .06em;
+      border: 1.5px solid var(--gold);
+      cursor: pointer;
+      border-radius: 2px;
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: .5rem;
+      transition: all .3s;
+    }
+    .btn-secondary:hover {
+      background: rgba(212,175,55,0.1);
+      transform: translateY(-2px);
+    }
+    @keyframes fadeSlideDown {
+      from { opacity: 0; transform: translateY(-18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── MARQUEE ───────────────────────────────── */
+    .marquee-bar {
+      background: var(--gold);
+      padding: .6rem 0;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 3rem;
+      animation: marqueeAnim 28s linear infinite;
+      white-space: nowrap;
+    }
+    .marquee-track span {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-size: .9rem;
+      font-weight: 600;
+      color: var(--maroon);
+      letter-spacing: .05em;
+      flex-shrink: 0;
+    }
+    @keyframes marqueeAnim {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    /* ── SECTIONS BASE ─────────────────────────── */
+    section { padding: 5rem 1.5rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      display: flex; align-items: center; gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .section-label::before, .section-label::after {
+      content: '';
+      flex: 1; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .section-label::after {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+    .section-label-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: .8rem;
+      color: var(--gold);
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .section-title {
+      font-family: 'Yeseva One', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--maroon);
+      text-align: center;
+      line-height: 1.2;
+      margin-bottom: .5rem;
+    }
+    .section-title-hi {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      color: var(--gold2);
+      text-align: center;
+      font-weight: 500;
+      margin-bottom: 2.5rem;
+    }
+
+    /* ── ABOUT PANDIT JI ───────────────────────── */
+    #about { background: var(--cream2); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .about-image-wrap {
+      position: relative;
+    }
+    .about-image-frame {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, var(--maroon) 0%, #3a0a0a 100%);
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 12px 12px 0 var(--gold), 24px 24px 0 rgba(212,175,55,0.2);
+    }
+    .about-image-placeholder {
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 1rem; padding: 2rem;
+    }
+    .about-image-placeholder .big-om {
+      font-size: 5rem;
+      color: rgba(212,175,55,0.4);
+    }
+    .about-image-placeholder p {
+      font-family: 'Cormorant Garamond', serif;
+      color: rgba(212,175,55,0.5);
+      font-size: .85rem;
+      text-align: center;
+      font-style: italic;
+    }
+    .about-image-corner {
+      position: absolute; top: -12px; left: -12px;
+      width: 60px; height: 60px;
+      border-top: 2.5px solid var(--gold);
+      border-left: 2.5px solid var(--gold);
+    }
+    .about-image-corner.br {
+      top: auto; left: auto; bottom: -12px; right: -12px;
+      border-top: none; border-left: none;
+      border-bottom: 2.5px solid var(--gold);
+      border-right: 2.5px solid var(--gold);
+    }
+    .about-text {}
+    .about-name {
+      font-family: 'Yeseva One', serif;
+      font-size: 2rem;
+      color: var(--maroon);
+      margin-bottom: .25rem;
+    }
+    .about-name-hi {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-size: 1.1rem;
+      color: var(--gold2);
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+    }
+    .about-divider {
+      width: 80px; height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      margin-bottom: 1.5rem;
+    }
+    .about-text p {
+      font-size: 1.1rem;
+      line-height: 1.85;
+      color: var(--text-mid);
+      margin-bottom: 1rem;
+    }
+    .about-badges {
+      display: flex; flex-wrap: wrap; gap: .6rem;
+      margin-top: 1.5rem;
+    }
+    .badge {
+      background: rgba(107,15,26,0.08);
+      border: 1px solid rgba(212,175,55,0.4);
+      color: var(--maroon);
+      padding: .35rem .9rem;
+      border-radius: 2px;
+      font-size: .85rem;
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: .04em;
+    }
+    .about-contact-row {
+      display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem;
+    }
+    .contact-btn {
+      display: inline-flex; align-items: center; gap: .5rem;
+      padding: .7rem 1.5rem;
+      border-radius: 2px;
+      font-family: 'Yeseva One', serif;
+      font-size: .9rem;
+      text-decoration: none;
+      transition: all .3s;
+      cursor: pointer; border: none;
+    }
+    .btn-call {
+      background: var(--maroon);
+      color: var(--gold);
+      box-shadow: 0 4px 16px rgba(107,15,26,0.25);
+    }
+    .btn-call:hover { background: #8b1a1a; transform: translateY(-2px); }
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      box-shadow: 0 4px 16px rgba(37,211,102,0.25);
+    }
+    .btn-whatsapp:hover { background: #20bc5a; transform: translateY(-2px); }
+
+    /* ── SERVICES ──────────────────────────────── */
+    #services { background: var(--cream); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .service-card {
+      background: white;
+      border: 1px solid rgba(212,175,55,0.2);
+      border-top: 3px solid var(--gold);
+      padding: 2rem 1.5rem;
+      border-radius: 4px;
+      transition: all .35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, rgba(107,15,26,0.03), transparent);
+      opacity: 0; transition: opacity .35s;
+    }
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(107,15,26,0.12);
+      border-top-color: var(--saffron);
+    }
+    .service-card:hover::before { opacity: 1; }
+    .service-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .service-name {
+      font-family: 'Yeseva One', serif;
+      font-size: 1.2rem;
+      color: var(--maroon);
+      margin-bottom: .25rem;
+    }
+    .service-name-hi {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-size: .85rem;
+      color: var(--gold2);
+      font-weight: 500;
+      margin-bottom: .8rem;
+    }
+    .service-desc {
+      font-size: .95rem;
+      color: #6b5040;
+      line-height: 1.7;
+      margin-bottom: 1.2rem;
+    }
+    .service-book-btn {
+      background: transparent;
+      border: 1.5px solid var(--maroon);
+      color: var(--maroon);
+      padding: .45rem 1.1rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: .9rem;
+      letter-spacing: .08em;
+      cursor: pointer;
+      border-radius: 2px;
+      transition: all .25s;
+      text-transform: uppercase;
+    }
+    .service-book-btn:hover {
+      background: var(--maroon);
+      color: var(--gold);
+    }
+
+    /* ── TIMINGS ───────────────────────────────── */
+    #timings {
+      background:
+        linear-gradient(135deg, rgba(107,15,26,0.97) 0%, rgba(26,5,5,0.98) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    #timings::before {
+      content: 'ॐ';
+      position: absolute;
+      font-size: 40rem;
+      color: rgba(212,175,55,0.03);
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      pointer-events: none;
+    }
+    #timings .section-title { color: var(--gold); }
+    #timings .section-title-hi { color: rgba(212,175,55,0.6); }
+    #timings .section-label-text { color: rgba(212,175,55,0.6); }
+    #timings .section-label::before { background: linear-gradient(90deg, transparent, rgba(212,175,55,0.4)); }
+    #timings .section-label::after { background: linear-gradient(90deg, rgba(212,175,55,0.4), transparent); }
+    .timings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      position: relative; z-index: 1;
+    }
+    .timing-card {
+      border: 1px solid rgba(212,175,55,0.2);
+      padding: 1.8rem 1.5rem;
+      text-align: center;
+      background: rgba(255,255,255,0.03);
+      backdrop-filter: blur(4px);
+      border-radius: 4px;
+      transition: all .3s;
+    }
+    .timing-card:hover {
+      border-color: var(--gold);
+      background: rgba(212,175,55,0.05);
+    }
+    .timing-icon { font-size: 2rem; display: block; margin-bottom: .8rem; }
+    .timing-puja {
+      font-family: 'Yeseva One', serif;
+      color: var(--gold);
+      font-size: 1rem;
+      margin-bottom: .25rem;
+    }
+    .timing-puja-hi {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      color: rgba(212,175,55,0.6);
+      font-size: .8rem;
+      margin-bottom: .8rem;
+    }
+    .timing-time {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--saffron);
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    /* ── BOOKING FORM ──────────────────────────── */
+    #booking { background: var(--cream2); }
+    .booking-wrap {
+      max-width: 700px; margin: 0 auto;
+      background: white;
+      border: 1px solid rgba(212,175,55,0.25);
+      border-radius: 4px;
+      padding: 3rem;
+      box-shadow: 0 8px 40px rgba(107,15,26,0.08);
+      position: relative;
+    }
+    .booking-wrap::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--maroon), var(--gold), var(--saffron));
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2rem;
+    }
+    .form-group {
+      display: flex; flex-direction: column; gap: .4rem;
+    }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: .85rem;
+      color: var(--text-mid);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .form-input, .form-select, .form-textarea {
+      padding: .65rem 1rem;
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: 2px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      color: var(--text-dark);
+      background: var(--cream);
+      transition: border-color .25s, box-shadow .25s;
+      outline: none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212,175,55,0.1);
+    }
+    .form-textarea { resize: vertical; min-height: 90px; }
+    .form-submit {
+      width: 100%;
+      background: linear-gradient(135deg, var(--maroon), #8b1a1a);
+      color: var(--gold);
+      border: none;
+      padding: 1rem;
+      font-family: 'Yeseva One', serif;
+      font-size: 1.05rem;
+      letter-spacing: .08em;
+      cursor: pointer;
+      border-radius: 2px;
+      transition: all .3s;
+      margin-top: .8rem;
+      display: flex; align-items: center; justify-content: center; gap: .6rem;
+    }
+    .form-submit:hover {
+      background: linear-gradient(135deg, #8b1a1a, var(--maroon));
+      box-shadow: 0 8px 24px rgba(107,15,26,0.3);
+      transform: translateY(-2px);
+    }
+
+    /* ── CONTACT ───────────────────────────────── */
+    #contact { background: var(--cream); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .contact-info {}
+    .contact-item {
+      display: flex; gap: 1rem; align-items: flex-start;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid rgba(212,175,55,0.15);
+    }
+    .contact-item:last-child { border-bottom: none; }
+    .contact-icon {
+      font-size: 1.4rem;
+      flex-shrink: 0; margin-top: .1rem;
+    }
+    .contact-item-title {
+      font-family: 'Yeseva One', serif;
+      font-size: .95rem;
+      color: var(--maroon);
+      margin-bottom: .2rem;
+      letter-spacing: .04em;
+    }
+    .contact-item-val {
+      font-size: 1rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+    }
+    .contact-item-val a {
+      color: var(--maroon);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-item-val a:hover { color: var(--gold2); }
+    .map-wrap {
+      border-radius: 4px;
+      overflow: hidden;
+      border: 2px solid rgba(212,175,55,0.3);
+      box-shadow: 0 8px 32px rgba(107,15,26,0.1);
+    }
+    .map-placeholder {
+      background: linear-gradient(135deg, #f5ede0, #ede0c8);
+      aspect-ratio: 16/10;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 1rem;
+      cursor: pointer;
+      transition: all .3s;
+    }
+    .map-placeholder:hover { filter: brightness(.95); }
+    .map-placeholder .map-icon { font-size: 3rem; }
+    .map-placeholder p {
+      font-family: 'Yeseva One', serif;
+      color: var(--maroon);
+      font-size: 1rem;
+    }
+    .map-placeholder small {
+      color: var(--text-mid);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: .9rem;
+    }
+    .map-open-btn {
+      background: var(--maroon);
+      color: var(--gold);
+      border: none;
+      padding: .7rem 1.8rem;
+      font-family: 'Yeseva One', serif;
+      cursor: pointer;
+      border-radius: 2px;
+      font-size: .95rem;
+      transition: all .3s;
+      display: inline-flex; align-items: center; gap: .5rem;
+      text-decoration: none;
+      margin-top: 1rem;
+    }
+    .map-open-btn:hover {
+      background: #8b1a1a;
+      transform: translateY(-2px);
+    }
+
+    /* ── FOOTER ────────────────────────────────── */
+    footer {
+      background: #0d0202;
+      padding: 3rem 1.5rem 1.5rem;
+      text-align: center;
+    }
+    .footer-om {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      font-size: 2.5rem;
+      color: var(--gold);
+      display: block;
+      margin-bottom: .5rem;
+    }
+    .footer-name {
+      font-family: 'Yeseva One', serif;
+      color: rgba(212,175,55,0.7);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .footer-links {
+      display: flex; gap: 2rem; justify-content: center;
+      flex-wrap: wrap; margin-bottom: 1.5rem;
+    }
+    .footer-links a {
+      color: rgba(255,248,231,0.4);
+      text-decoration: none;
+      font-size: .9rem;
+      font-family: 'Cormorant Garamond', serif;
+      letter-spacing: .06em;
+      transition: color .2s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copy {
+      color: rgba(255,255,255,0.2);
+      font-size: .8rem;
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    /* ── BOOKING MODAL ─────────────────────────── */
+    #booking-modal {
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(13,2,2,0.85);
+      backdrop-filter: blur(6px);
+      display: none; align-items: center; justify-content: center;
+      padding: 1rem;
+    }
+    #booking-modal.open { display: flex; }
+    .modal-box {
+      background: white;
+      max-width: 560px; width: 100%;
+      border-radius: 4px;
+      overflow: hidden;
+      animation: modalIn .35s ease;
+      position: relative;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(20px) scale(.97); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-header {
+      background: linear-gradient(135deg, var(--maroon), #3a0a0a);
+      padding: 1.5rem 2rem;
+      position: relative;
+    }
+    .modal-header h3 {
+      font-family: 'Yeseva One', serif;
+      color: var(--gold);
+      font-size: 1.3rem;
+    }
+    .modal-header p {
+      font-family: 'Noto Sans Devanagari', sans-serif;
+      color: rgba(212,175,55,0.6);
+      font-size: .8rem;
+      margin-top: .2rem;
+    }
+    .modal-close {
+      position: absolute; top: 1rem; right: 1rem;
+      background: transparent;
+      border: none;
+      color: rgba(212,175,55,0.5);
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: color .2s;
+      line-height: 1;
+    }
+    .modal-close:hover { color: var(--gold); }
+    .modal-body { padding: 1.8rem 2rem; }
+
+    /* ── FLOATING ACTION BUTTONS ───────────────── */
+    .fab-container {
+      position: fixed; bottom: 2rem; right: 1.5rem;
+      display: flex; flex-direction: column; gap: .75rem;
+      z-index: 50;
+    }
+    .fab {
+      width: 52px; height: 52px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+      transition: all .3s;
+    }
+    .fab:hover { transform: scale(1.1); }
+    .fab-call { background: var(--maroon); color: var(--gold); }
+    .fab-wa   { background: #25D366; color: white; }
+
+    /* ── SCROLL ANIMATIONS ─────────────────────── */
+    .reveal {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left {
+      opacity: 0; transform: translateX(-24px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right {
+      opacity: 0; transform: translateX(24px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    /* ── MOBILE ────────────────────────────────── */
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; }
+      .about-image-wrap { max-width: 260px; margin: 0 auto; }
+      .about-image-frame { aspect-ratio: 1/1; }
+      .form-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      #hamburger { display: flex; }
+      .nav-links.open {
+        display: flex; flex-direction: column;
+        position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(13,2,2,0.97);
+        align-items: center; justify-content: center;
+        gap: 2rem; z-index: 99;
+      }
+      .nav-links.open a { font-size: 1.4rem; }
+      .booking-wrap { padding: 1.8rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     LANGUAGE GATE
+═══════════════════════════════════════════════ -->
+<div id="lang-gate">
+  <div class="gate-box">
+    <span class="gate-om">ॐ</span>
+    <div class="gate-title-en">Shri Lakshmi Narayan Mandir</div>
+    <div class="gate-title-hi">श्री लक्ष्मी नारायण मंदिर</div>
+    <div class="gate-divider"></div>
+    <p class="gate-prompt">Select Language / भाषा चुनें</p>
+    <div class="gate-btns">
+      <button class="gate-btn" onclick="selectLang('en')">🇮🇳 English</button>
+      <button class="gate-btn" onclick="selectLang('hi')">🇮🇳 हिन्दी</button>
+    </div>
+    <div class="gate-divider" style="margin-top:1.5rem"></div>
+    <p class="gate-subtitle">॥ हरि ॐ तत्सत् ॥</p>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      Shri Lakshmi Narayan Mandir
+      <span data-en="Haridwar, Uttarakhand" data-hi="हरिद्वार, उत्तराखण्ड">Haridwar, Uttarakhand</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about" data-en="About" data-hi="परिचय">About</a></li>
+      <li><a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a></li>
+      <li><a href="#timings" data-en="Timings" data-hi="समय">Timings</a></li>
+      <li><a href="#kundali-section" data-en="Kundali" data-hi="कुण्डली">Kundali</a></li>
+      <li><a href="#contact" data-en="Contact" data-hi="सम्पर्क">Contact</a></li>
+      <li><a href="#booking" class="nav-cta" data-en="Book Now" data-hi="बुकिंग">Book Now</a></li>
+    </ul>
+    <div id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════ -->
+<section id="hero">
+  <svg class="hero-mandala" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="200" cy="200" r="190" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="160" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="130" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="100" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="70" stroke="#D4AF37" stroke-width="0.5"/>
+    <circle cx="200" cy="200" r="40" stroke="#D4AF37" stroke-width="0.5"/>
+    <line x1="10" y1="200" x2="390" y2="200" stroke="#D4AF37" stroke-width="0.4"/>
+    <line x1="200" y1="10" x2="200" y2="390" stroke="#D4AF37" stroke-width="0.4"/>
+    <line x1="55" y1="55" x2="345" y2="345" stroke="#D4AF37" stroke-width="0.3"/>
+    <line x1="345" y1="55" x2="55" y2="345" stroke="#D4AF37" stroke-width="0.3"/>
+    <line x1="10" y1="125" x2="390" y2="275" stroke="#D4AF37" stroke-width="0.2"/>
+    <line x1="10" y1="275" x2="390" y2="125" stroke="#D4AF37" stroke-width="0.2"/>
+    <line x1="125" y1="10" x2="275" y2="390" stroke="#D4AF37" stroke-width="0.2"/>
+    <line x1="275" y1="10" x2="125" y2="390" stroke="#D4AF37" stroke-width="0.2"/>
+    <!-- Lotus petals -->
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(0 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(45 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(90 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(135 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(180 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(225 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(270 200 200)"/>
+    <ellipse cx="200" cy="130" rx="14" ry="40" fill="#D4AF37" opacity="0.15" transform="rotate(315 200 200)"/>
+  </svg>
+
+  <div class="hero-content">
+    <span class="hero-om">ॐ</span>
+    <div class="hero-mandir-name" data-en="Mandir Shri Lakshmi Narayan" data-hi="मंदिर श्री लक्ष्मी नारायण">
+      Mandir Shri Lakshmi Narayan
+    </div>
+    <div class="hero-hi-name" data-en="श्री लक्ष्मी नारायण मंदिर" data-hi="श्री लक्ष्मी नारायण मंदिर">
+      श्री लक्ष्मी नारायण मंदिर
+    </div>
+    <div class="hero-divider"></div>
+    <div class="hero-pandit" data-en="Head Priest" data-hi="मुख्य पुजारी">Head Priest</div>
+    <div class="hero-pandit-name">Pandit Ji Shanti Prasad Raturi Ji</div>
+    <div class="hero-pandit-name" style="font-family:'Noto Sans Devanagari',sans-serif;font-size:1rem;color:rgba(255,153,51,0.7);margin-top:.25rem">
+      पंडित जी शान्ति प्रसाद रतूड़ी जी
+    </div>
+    <p class="hero-tagline" data-en="॥ Dharm Karmo Ka Mool Hai, Shraddha Uski Shakti ॥" data-hi="॥ धर्म कर्मों का मूल है, श्रद्धा उसकी शक्ति ॥">
+      ॥ Dharm Karmo Ka Mool Hai, Shraddha Uski Shakti ॥
+    </p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary" data-en="📿 Book Consultation" data-hi="📿 परामर्श बुक करें">
+        📿 Book Consultation
+      </a>
+      <a href="#kundali-section" class="btn-secondary" data-en="🔮 Kundali" data-hi="🔮 कुण्डली">
+        🔮 Kundali
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     MARQUEE
+═══════════════════════════════════════════════ -->
+<div class="marquee-bar">
+  <div class="marquee-track" id="marquee-track">
+    <!-- filled by JS -->
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════════ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">
+      <span class="section-label-text" data-en="The Priest" data-hi="पुजारी परिचय">The Priest</span>
+    </div>
+    <h2 class="section-title reveal" data-en="Pandit Ji Shanti Prasad Raturi Ji" data-hi="पंडित जी शान्ति प्रसाद रतूड़ी जी">
+      Pandit Ji Shanti Prasad Raturi Ji
+    </h2>
+    <p class="section-title-hi reveal" data-en="पंडित जी शान्ति प्रसाद रतूड़ी जी" data-hi="एक समर्पित एवं अनुभवी ज्योतिषाचार्य">
+      पंडित जी शान्ति प्रसाद रतूड़ी जी
+    </p>
+
+    <div class="about-grid">
+      <div class="about-image-wrap reveal-left">
+        <div class="about-image-corner"></div>
+        <div class="about-image-frame">
+          <div class="about-image-placeholder">
+            <span class="big-om">🪔</span>
+            <p data-en="Photo of Pandit Ji&#10;Shanti Prasad Raturi Ji" data-hi="पंडित जी का चित्र">Photo of Pandit Ji<br>Shanti Prasad Raturi Ji</p>
+          </div>
+        </div>
+        <div class="about-image-corner br"></div>
+      </div>
+
+      <div class="about-text reveal-right">
+        <div class="about-name" data-en="Pandit Shanti Prasad Raturi Ji" data-hi="पंडित शान्ति प्रसाद रतूड़ी जी">
+          Pandit Shanti Prasad Raturi Ji
+        </div>
+        <div class="about-name-hi" data-en="Head Priest · Vedic Astrologer · Spiritual Guide" data-hi="मुख्य पुजारी · वैदिक ज्योतिषाचार्य · आध्यात्मिक मार्गदर्शक">
+          Head Priest · Vedic Astrologer · Spiritual Guide
+        </div>
+        <div class="about-divider"></div>
+        <p data-en="With decades of devout service at Mandir Shri Lakshmi Narayan Mandir, Pandit Ji Shanti Prasad Raturi Ji is a revered Vedic scholar and spiritualist rooted in the sacred traditions of Uttarakhand. His lineage traces back to the ancient Brahmin pandit families of the Garhwal Himalayas."
+           data-hi="मंदिर श्री लक्ष्मी नारायण मंदिर में दशकों की श्रद्धापूर्ण सेवा के साथ, पंडित जी शान्ति प्रसाद रतूड़ी जी एक आदरणीय वैदिक विद्वान एवं आध्यात्मिक हैं जो उत्तराखण्ड की पवित्र परंपराओं में निहित हैं।">
+          With decades of devout service at Mandir Shri Lakshmi Narayan Mandir, Pandit Ji Shanti Prasad Raturi Ji is a revered Vedic scholar and spiritualist rooted in the sacred traditions of Uttarakhand. His lineage traces back to the ancient Brahmin pandit families of the Garhwal Himalayas.
+        </p>
+        <p data-en="Deeply versed in Jyotish Shastra (Vedic Astrology), Vastu Vidya, and all sixteen Samskaras, Pandit Ji provides deeply personal guidance for life's most sacred moments — from birth to marriage, from griha pravesh to moksha-related rites."
+           data-hi="ज्योतिष शास्त्र, वास्तु विद्या और सोलह संस्कारों में गहरी पारंगत होने के कारण, पंडित जी जीवन के सबसे पवित्र क्षणों के लिए गहरा व्यक्तिगत मार्गदर्शन प्रदान करते हैं।">
+          Deeply versed in Jyotish Shastra (Vedic Astrology), Vastu Vidya, and all sixteen Samskaras, Pandit Ji provides deeply personal guidance for life's most sacred moments — from birth to marriage, from griha pravesh to moksha-related rites.
+        </p>
+        <div class="about-badges">
+          <span class="badge" data-en="Vedic Astrology" data-hi="वैदिक ज्योतिष">Vedic Astrology</span>
+          <span class="badge" data-en="Vastu Shastra" data-hi="वास्तु शास्त्र">Vastu Shastra</span>
+          <span class="badge" data-en="Puja Anushthan" data-hi="पूजा अनुष्ठान">Puja Anushthan</span>
+          <span class="badge" data-en="Kundali Reading" data-hi="कुण्डली वाचन">Kundali Reading</span>
+          <span class="badge" data-en="Muhurat Calculation" data-hi="मुहूर्त गणना">Muhurat Calculation</span>
+          <span class="badge" data-en="Marriage Rites" data-hi="विवाह संस्कार">Marriage Rites</span>
+        </div>
+        <div class="about-contact-row">
+          <a href="tel:+919416953994" class="contact-btn btn-call">
+            📞 <span data-en="+91 94169 53994" data-hi="+91 94169 53994">+91 94169 53994</span>
+          </a>
+          <a href="https://wa.me/919416953994?text=Namaste%20Pandit%20Ji%2C%20I%20would%20like%20to%20enquire%20about%20your%20services."
+             target="_blank" class="contact-btn btn-whatsapp">
+            💬 <span data-en="Chat on WhatsApp" data-hi="व्हाट्सएप पर संपर्क">Chat on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     SERVICES
+═══════════════════════════════════════════════ -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-label">
+      <span class="section-label-text" data-en="Divine Services" data-hi="दिव्य सेवाएँ">Divine Services</span>
+    </div>
+    <h2 class="section-title reveal" data-en="Sacred Services Offered" data-hi="प्रदान की जाने वाली पवित्र सेवाएँ">Sacred Services Offered</h2>
+    <p class="section-title-hi reveal" data-en="पूजा · ज्योतिष · वास्तु · अनुष्ठान" data-hi="पूजा · ज्योतिष · वास्तु · अनुष्ठान">
+      पूजा · ज्योतिष · वास्तु · अनुष्ठान
+    </p>
+    <div class="services-grid">
+      <!-- Service 1 -->
+      <div class="service-card reveal">
+        <span class="service-icon">🪔</span>
+        <div class="service-name" data-en="Puja Anushthan" data-hi="पूजा अनुष्ठान">Puja Anushthan</div>
+        <div class="service-name-hi" data-en="पूजा अनुष्ठान" data-hi="Puja Anushthan">पूजा अनुष्ठान</div>
+        <div class="service-desc" data-en="Sacred rituals performed with Vedic mantras for prosperity, health, and spiritual well-being. Satyanarayan, Griha Shanti, Navgraha Puja and more." data-hi="समृद्धि, स्वास्थ्य और आध्यात्मिक कल्याण के लिए वैदिक मंत्रों के साथ पवित्र अनुष्ठान। सत्यनारायण, गृह शांति, नवग्रह पूजा आदि।">
+          Sacred rituals performed with Vedic mantras for prosperity, health, and spiritual well-being. Satyanarayan, Griha Shanti, Navgraha Puja and more.
+        </div>
+        <button class="service-book-btn" onclick="openBooking('Puja Anushthan')" data-en="Book Now" data-hi="अभी बुक करें">Book Now</button>
+      </div>
+      <!-- Service 2 -->
+      <div class="service-card reveal">
+        <span class="service-icon">🔮</span>
+        <div class="service-name" data-en="Kundali Reading" data-hi="कुण्डली वाचन">Kundali Reading</div>
+        <div class="service-name-hi" data-en="कुण्डली वाचन" data-hi="Kundali Reading">कुण्डली वाचन</div>
+        <div class="service-desc" data-en="Detailed Vedic birth chart analysis covering career, marriage, health, finances, and life path. Personalized predictions and remedies." data-hi="करियर, विवाह, स्वास्थ्य, वित्त और जीवन पथ को कवर करने वाला विस्तृत वैदिक जन्मकुंडली विश्लेषण।">
+          Detailed Vedic birth chart analysis covering career, marriage, health, finances, and life path. Personalized predictions and remedies.
+        </div>
+        <button class="service-book-btn" onclick="openBooking('Kundali Reading')" data-en="Book Now" data-hi="अभी बुक करें">Book Now</button>
+      </div>
+      <!-- Service 3 -->
+      <div class="service-card reveal">
+        <span class="service-icon">🏠</span>
+        <div class="service-name" data-en="Vastu Consultation" data-hi="वास्तु परामर्श">Vastu Consultation</div>
+        <div class="service-name-hi" data-en="वास्तु परामर्श" data-hi="Vastu Consultation">वास्तु परामर्श</div>
+        <div class="service-desc" data-en="Ancient science of space and energy alignment for your home or office. Ensure harmony, positivity, and prosperity through proper Vastu." data-hi="आपके घर या कार्यालय के लिए स्थान और ऊर्जा संरेखण का प्राचीन विज्ञान। उचित वास्तु के माध्यम से सामंजस्य सुनिश्चित करें।">
+          Ancient science of space and energy alignment for your home or office. Ensure harmony, positivity, and prosperity through proper Vastu.
+        </div>
+        <button class="service-book-btn" onclick="openBooking('Vastu Consultation')" data-en="Book Now" data-hi="अभी बुक करें">Book Now</button>
+      </div>
+      <!-- Service 4 -->
+      <div class="service-card reveal">
+        <span class="service-icon">⏰</span>
+        <div class="service-name" data-en="Muhurat Calculation" data-hi="मुहूर्त गणना">Muhurat Calculation</div>
+        <div class="service-name-hi" data-en="मुहूर्त गणना" data-hi="Muhurat Calculation">मुहूर्त गणना</div>
+        <div class="service-desc" data-en="Auspicious time calculation for marriage, griha pravesh, business inauguration, naming ceremony, and all major life events." data-hi="विवाह, गृह प्रवेश, व्यापार उद्घाटन, नामकरण समारोह और सभी प्रमुख जीवन घटनाओं के लिए शुभ मुहूर्त गणना।">
+          Auspicious time calculation for marriage, griha pravesh, business inauguration, naming ceremony, and all major life events.
+        </div>
+        <button class="service-book-btn" onclick="openBooking('Muhurat Calculation')" data-en="Book Now" data-hi="अभी बुक करें">Book Now</button>
+      </div>
+      <!-- Service 5 -->
+      <div class="service-card reveal">
+        <span class="service-icon">💍</span>
+        <div class="service-name" data-en="Kundali Milan" data-hi="कुण्डली मिलान">Kundali Milan</div>
+        <div class="service-name-hi" data-en="कुण्डली मिलान" data-hi="Kundali Milan">कुण्डली मिलान</div>
+        <div class="service-desc" data-en="Detailed horoscope matching (Ashta Koota) for marriage compatibility. 36-point Guna Milan with full report and recommendations." data-hi="विवाह अनुकूलता के लिए विस्तृत कुण्डली मिलान (अष्ट कूट)। पूर्ण रिपोर्ट और अनुशंसाओं के साथ 36 गुण मिलान।">
+          Detailed horoscope matching (Ashta Koota) for marriage compatibility. 36-point Guna Milan with full report and recommendations.
+        </div>
+        <button class="service-book-btn" onclick="window.location.href='#kundali-section'" data-en="Try Online" data-hi="ऑनलाइन देखें">Try Online</button>
+      </div>
+      <!-- Service 6 -->
+      <div class="service-card reveal">
+        <span class="service-icon">🌺</span>
+        <div class="service-name" data-en="Samskara Ceremonies" data-hi="संस्कार समारोह">Samskara Ceremonies</div>
+        <div class="service-name-hi" data-en="संस्कार समारोह" data-hi="Samskara Ceremonies">संस्कार समारोह</div>
+        <div class="service-desc" data-en="Presiding over all 16 sacred Hindu Samskaras — from Namakaran and Annaprashan to Vivah and Antyesti. Performed with complete Vedic rituals." data-hi="सभी 16 पवित्र हिंदू संस्कारों का संचालन — नामकरण और अन्नप्राशन से लेकर विवाह और अंत्येष्टि तक।">
+          Presiding over all 16 sacred Hindu Samskaras — from Namakaran and Annaprashan to Vivah and Antyesti. Performed with complete Vedic rituals.
+        </div>
+        <button class="service-book-btn" onclick="openBooking('Samskara Ceremony')" data-en="Book Now" data-hi="अभी बुक करें">Book Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     TIMINGS
+═══════════════════════════════════════════════ -->
+<section id="timings">
+  <div class="section-inner">
+    <div class="section-label">
+      <span class="section-label-text" data-en="Daily Schedule" data-hi="दैनिक कार्यक्रम">Daily Schedule</span>
+    </div>
+    <h2 class="section-title reveal" data-en="Mandir Timings" data-hi="मंदिर समय">Mandir Timings</h2>
+    <p class="section-title-hi reveal" data-en="प्रतिदिन दर्शन एवं पूजा का समय" data-hi="प्रतिदिन दर्शन एवं पूजा का समय">
+      प्रतिदिन दर्शन एवं पूजा का समय
+    </p>
+    <div class="timings-grid">
+      <div class="timing-card reveal">
+        <span class="timing-icon">🌅</span>
+        <div class="timing-puja" data-en="Mangala Aarti" data-hi="मंगला आरती">Mangala Aarti</div>
+        <div class="timing-puja-hi" data-en="मंगला आरती" data-hi="Mangala Aarti">मंगला आरती</div>
+        <div class="timing-time">5:00 AM</div>
+      </div>
+      <div class="timing-card reveal">
+        <span class="timing-icon">🌄</span>
+        <div class="timing-puja" data-en="Pratah Darshan" data-hi="प्रातः दर्शन">Pratah Darshan</div>
+        <div class="timing-puja-hi" data-en="प्रातः दर्शन" data-hi="Pratah Darshan">प्रातः दर्शन</div>
+        <div class="timing-time">6:00 – 12:00 PM</div>
+      </div>
+      <div class="timing-card reveal">
+        <span class="timing-icon">🕛</span>
+        <div class="timing-puja" data-en="Madhyanha Aarti" data-hi="मध्याह्न आरती">Madhyanha Aarti</div>
+        <div class="timing-puja-hi" data-en="मध्याह्न आरती" data-hi="Madhyanha Aarti">मध्याह्न आरती</div>
+        <div class="timing-time">12:00 PM</div>
+      </div>
+      <div class="timing-card reveal">
+        <span class="timing-icon">🌆</span>
+        <div class="timing-puja" data-en="Sandhya Darshan" data-hi="सन्ध्या दर्शन">Sandhya Darshan</div>
+        <div class="timing-puja-hi" data-en="सन्ध्या दर्शन" data-hi="Sandhya Darshan">सन्ध्या दर्शन</div>
+        <div class="timing-time">4:00 – 8:00 PM</div>
+      </div>
+      <div class="timing-card reveal">
+        <span class="timing-icon">🌇</span>
+        <div class="timing-puja" data-en="Sandhya Aarti" data-hi="सन्ध्या आरती">Sandhya Aarti</div>
+        <div class="timing-puja-hi" data-en="सन्ध्या आरती" data-hi="Sandhya Aarti">सन्ध्या आरती</div>
+        <div class="timing-time">7:00 PM</div>
+      </div>
+      <div class="timing-card reveal">
+        <span class="timing-icon">🌙</span>
+        <div class="timing-puja" data-en="Shayan Aarti" data-hi="शयन आरती">Shayan Aarti</div>
+        <div class="timing-puja-hi" data-en="शयन आरती" data-hi="Shayan Aarti">शयन आरती</div>
+        <div class="timing-time">8:30 PM</div>
+      </div>
+    </div>
+    <p style="text-align:center;color:rgba(212,175,55,0.5);font-size:.85rem;margin-top:2rem;font-family:'Cormorant Garamond',serif;font-style:italic;"
+       data-en="* Timings may vary on festival days. Please call to confirm."
+       data-hi="* त्योहारों के दिन समय में परिवर्तन हो सकता है। कृपया पुष्टि के लिए कॉल करें।">
+      * Timings may vary on festival days. Please call to confirm.
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     KUNDALI PLACEHOLDER (Part 2)
+═══════════════════════════════════════════════ -->
+<section id="kundali-section" style="background:var(--cream2)">
+  <div class="section-inner">
+    <div class="section-label">
+      <span class="section-label-text" data-en="Vedic Astrology" data-hi="वैदिक ज्योतिष">Vedic Astrology</span>
+    </div>
+    <h2 class="section-title reveal" data-en="Kundali Generator & Milan" data-hi="कुण्डली जनरेटर और मिलान">Kundali Generator & Milan</h2>
+    <p class="section-title-hi reveal" data-en="जन्मकुण्डली · अष्ट कूट मिलान · ग्रह स्थिति" data-hi="जन्मकुण्डली · अष्ट कूट मिलान · ग्रह स्थिति">
+      जन्मकुण्डली · अष्ट कूट मिलान · ग्रह स्थिति
+    </p>
+    <div id="kundali-placeholder" style="max-width:700px;margin:0 auto;background:white;border:1px dashed rgba(212,175,55,0.4);border-radius:4px;padding:3rem;text-align:center;">
+      <div style="font-size:4rem;margin-bottom:1rem">🔮</div>
+      <h3 style="font-family:'Yeseva One',serif;color:var(--maroon);font-size:1.5rem;margin-bottom:.5rem" data-en="Kundali Features Coming in Part 2" data-hi="कुण्डली सुविधाएँ भाग 2 में आ रही हैं">
+        Kundali Features Coming in Part 2
+      </h3>
+      <p style="font-family:'Cormorant Garamond',serif;color:var(--text-mid);font-size:1rem;line-height:1.7" data-en="The full working Kundali Generator (Vedic Birth Chart) and Kundali Milan (Ashta Koota 36-point matching) with real astrology calculations will be added in Part 2 of this build. Stay tuned!" data-hi="पूर्ण कार्यशील कुण्डली जनरेटर और कुण्डली मिलान (अष्ट कूट 36 गुण मिलान) वास्तविक ज्योतिष गणनाओं के साथ इस निर्माण के भाग 2 में जोड़ा जाएगा।">
+        The full working Kundali Generator (Vedic Birth Chart) and Kundali Milan (Ashta Koota 36-point matching) with real astrology calculations will be added in Part 2 of this build.
+      </p>
+      <div style="margin-top:1.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+        <a href="#booking" class="btn-primary" style="font-size:.9rem" data-en="📿 Book Kundali Reading" data-hi="📿 कुण्डली वाचन बुक करें">
+          📿 Book Kundali Reading
+        </a>
+        <a href="https://wa.me/919416953994?text=Namaste%20Pandit%20Ji%2C%20I%20want%20to%20get%20my%20Kundali%20done." target="_blank" class="btn-secondary" style="font-size:.9rem" data-en="💬 Ask on WhatsApp" data-hi="💬 WhatsApp पर पूछें">
+          💬 Ask on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     BOOKING FORM
+═══════════════════════════════════════════════ -->
+<section id="booking">
+  <div class="section-inner">
+    <div class="section-label">
+      <span class="section-label-text" data-en="Appointments" data-hi="अपॉइंटमेंट">Appointments</span>
+    </div>
+    <h2 class="section-title reveal" data-en="Book a Consultation" data-hi="परामर्श बुक करें">Book a Consultation</h2>
+    <p class="section-title-hi reveal" data-en="Directly via WhatsApp to Pandit Ji" data-hi="सीधे पंडित जी को व्हाट्सएप पर">
+      Directly via WhatsApp to Pandit Ji
+    </p>
+    <div class="booking-wrap reveal">
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label" data-en="Your Full Name" data-hi="पूरा नाम">Your Full Name</label>
+          <input class="form-input" id="bk-name" type="text" placeholder="Ram Sharma" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-en="Phone Number" data-hi="फ़ोन नंबर">Phone Number</label>
+          <input class="form-input" id="bk-phone" type="tel" placeholder="+91 98765 43210" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-en="Service Required" data-hi="सेवा का प्रकार">Service Required</label>
+          <select class="form-select" id="bk-service">
+            <option value="" data-en="Select a service…" data-hi="सेवा चुनें…">Select a service…</option>
+            <option data-en="Puja Anushthan" data-hi="पूजा अनुष्ठान">Puja Anushthan</option>
+            <option data-en="Kundali Reading" data-hi="कुण्डली वाचन">Kundali Reading</option>
+            <option data-en="Kundali Milan" data-hi="कुण्डली मिलान">Kundali Milan</option>
+            <option data-en="Vastu Consultation" data-hi="वास्तु परामर्श">Vastu Consultation</option>
+            <option data-en="Muhurat Calculation" data-hi="मुहूर्त गणना">Muhurat Calculation</option>
+            <option data-en="Samskara Ceremony" data-hi="संस्कार समारोह">Samskara Ceremony</option>
+            <option data-en="Other" data-hi="अन्य">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-en="Preferred Date" data-hi="पसंदीदा तारीख">Preferred Date</label>
+          <input class="form-input" id="bk-date" type="date" />
+        </div>
+        <div class="form-group full">
+          <label class="form-label" data-en="Message / Special Requirements" data-hi="संदेश / विशेष आवश्यकताएँ">Message / Special Requirements</label>
+          <textarea class="form-textarea" id="bk-message" placeholder="Please describe what you need…"></textarea>
+        </div>
+      </div>
+      <button class="form-submit" onclick="submitBooking()">
+        <span>💬</span>
+        <span data-en="Send Booking via WhatsApp" data-hi="व्हाट्सएप से बुकिंग भेजें">Send Booking via WhatsApp</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label">
+      <span class="section-label-text" data-en="Get In Touch" data-hi="संपर्क करें">Get In Touch</span>
+    </div>
+    <h2 class="section-title reveal" data-en="Contact & Location" data-hi="संपर्क एवं स्थान">Contact & Location</h2>
+    <p class="section-title-hi reveal" data-en="मंदिर का पता एवं संपर्क विवरण" data-hi="मंदिर का पता एवं संपर्क विवरण">
+      मंदिर का पता एवं संपर्क विवरण
+    </p>
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <div class="contact-item">
+          <span class="contact-icon">🏛️</span>
+          <div>
+            <div class="contact-item-title" data-en="Temple Name" data-hi="मंदिर का नाम">Temple Name</div>
+            <div class="contact-item-val">
+              Mandir Shri Lakshmi Narayan Mandir<br>
+              <span style="font-family:'Noto Sans Devanagari',sans-serif;font-size:.9rem">मंदिर श्री लक्ष्मी नारायण मंदिर</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🧘‍♂️</span>
+          <div>
+            <div class="contact-item-title" data-en="Head Priest" data-hi="मुख्य पुजारी">Head Priest</div>
+            <div class="contact-item-val">
+              Pandit Ji Shanti Prasad Raturi Ji<br>
+              <span style="font-family:'Noto Sans Devanagari',sans-serif;font-size:.9rem">पंडित जी शान्ति प्रसाद रतूड़ी जी</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <div class="contact-item-title" data-en="Phone / WhatsApp" data-hi="फ़ोन / व्हाट्सएप">Phone / WhatsApp</div>
+            <div class="contact-item-val">
+              <a href="tel:+919416953994">+91 94169 53994</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🕐</span>
+          <div>
+            <div class="contact-item-title" data-en="Darshan Hours" data-hi="दर्शन समय">Darshan Hours</div>
+            <div class="contact-item-val" data-en="Morning: 6:00 AM – 12:00 PM&#10;Evening: 4:00 PM – 8:30 PM" data-hi="प्रातः: 6:00 AM – 12:00 PM&#10;सायं: 4:00 PM – 8:30 PM">
+              Morning: 6:00 AM – 12:00 PM<br>Evening: 4:00 PM – 8:30 PM
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem">
+          <a href="tel:+919416953994" class="contact-btn btn-call">
+            📞 <span data-en="Call Now" data-hi="अभी कॉल करें">Call Now</span>
+          </a>
+          <a href="https://wa.me/919416953994" target="_blank" class="contact-btn btn-whatsapp">
+            💬 <span data-en="WhatsApp" data-hi="व्हाट्सएप">WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal-right">
+        <div class="map-wrap">
+          <a href="https://maps.app.goo.gl/BXaEfsNKnrXp8GYA8" target="_blank" style="display:block">
+            <div class="map-placeholder">
+              <span class="map-icon">📍</span>
+              <p data-en="Mandir Shri Lakshmi Narayan Mandir" data-hi="मंदिर श्री लक्ष्मी नारायण मंदिर">Mandir Shri Lakshmi Narayan Mandir</p>
+              <small data-en="Click to open in Google Maps" data-hi="Google Maps में खोलने के लिए क्लिक करें">Click to open in Google Maps ↗</small>
+            </div>
+          </a>
+        </div>
+        <div style="text-align:center;margin-top:1rem">
+          <a href="https://maps.app.goo.gl/BXaEfsNKnrXp8GYA8" target="_blank" class="map-open-btn">
+            🗺️ <span data-en="Get Directions" data-hi="रास्ता देखें">Get Directions</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer>
+  <span class="footer-om">ॐ</span>
+  <div class="footer-name" data-en="Mandir Shri Lakshmi Narayan Mandir" data-hi="मंदिर श्री लक्ष्मी नारायण मंदिर">
+    Mandir Shri Lakshmi Narayan Mandir
+  </div>
+  <nav class="footer-links">
+    <a href="#about"    data-en="About"    data-hi="परिचय">About</a>
+    <a href="#services" data-en="Services" data-hi="सेवाएँ">Services</a>
+    <a href="#timings"  data-en="Timings"  data-hi="समय">Timings</a>
+    <a href="#kundali-section" data-en="Kundali" data-hi="कुण्डली">Kundali</a>
+    <a href="#contact"  data-en="Contact"  data-hi="सम्पर्क">Contact</a>
+    <a href="#booking"  data-en="Book Now" data-hi="बुकिंग">Book Now</a>
+  </nav>
+  <div style="color:rgba(212,175,55,0.3);font-size:.85rem;font-family:'Cormorant Garamond',serif;margin-bottom:.5rem;font-style:italic">
+    ॥ सर्वे भवन्तु सुखिनः · सर्वे सन्तु निरामयाः ॥
+  </div>
+  <div class="footer-copy">
+    © 2025 Mandir Shri Lakshmi Narayan Mandir. Pandit Ji Shanti Prasad Raturi Ji.
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════
+     FLOATING BUTTONS
+═══════════════════════════════════════════════ -->
+<div class="fab-container">
+  <a href="tel:+919416953994" class="fab fab-call" title="Call">📞</a>
+  <a href="https://wa.me/919416953994" target="_blank" class="fab fab-wa" title="WhatsApp">💬</a>
+</div>
+
+<!-- ════════════════════════════════════════════
+     BOOKING MODAL
+═══════════════════════════════════════════════ -->
+<div id="booking-modal" onclick="if(event.target===this)closeModal()">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="modal-service-title">Book: Puja Anushthan</h3>
+      <p data-en="Send request via WhatsApp to Pandit Ji" data-hi="पंडित जी को व्हाट्सएप के माध्यम से अनुरोध भेजें">Send request via WhatsApp to Pandit Ji</p>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div style="display:flex;flex-direction:column;gap:1rem">
+        <div class="form-group">
+          <label class="form-label" data-en="Your Name" data-hi="आपका नाम">Your Name</label>
+          <input class="form-input" id="m-name" type="text" placeholder="Your full name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-en="Phone Number" data-hi="फ़ोन नंबर">Phone Number</label>
+          <input class="form-input" id="m-phone" type="tel" placeholder="+91 XXXXX XXXXX" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-en="Preferred Date" data-hi="पसंदीदा तारीख">Preferred Date</label>
+          <input class="form-input" id="m-date" type="date" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-en="Message" data-hi="संदेश">Message</label>
+          <textarea class="form-textarea" id="m-msg" placeholder="Any special requirements…"></textarea>
+        </div>
+        <button class="form-submit" onclick="submitModal()">
+          💬 <span data-en="Send via WhatsApp" data-hi="व्हाट्सएप से भेजें">Send via WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════ -->
+<script>
+// ── LANGUAGE ──────────────────────────────────
+let currentLang = 'en';
+
+function selectLang(lang) {
+  currentLang = lang;
+  document.documentElement.setAttribute('data-lang', lang);
+  // Fade out gate
+  const gate = document.getElementById('lang-gate');
+  gate.style.transition = 'opacity .6s ease';
+  gate.style.opacity = '0';
+  setTimeout(() => gate.style.display = 'none', 600);
+  applyLang(lang);
+}
+
+function applyLang(lang) {
+  const elements = document.querySelectorAll('[data-en],[data-hi]');
+  elements.forEach(el => {
+    const text = el.getAttribute('data-' + lang);
+    if (text) el.textContent = text;
+  });
+  // Update placeholders
+  document.querySelectorAll('[placeholder]').forEach(el => {
+    // keep placeholders in English for usability
+  });
+  updateMarquee(lang);
+}
+
+// ── MARQUEE ────────────────────────────────────
+const marqueeItems = {
+  en: ['🪔 Jai Shri Lakshmi Narayan 🪔', '🌺 Puja Bookings Open • Call +91 94169 53994', '✨ Kundali Reading & Vastu Consultation Available', '🙏 Har Har Mahadev', '📿 Muhurat Calculation for Auspicious Events', '🌸 Griha Pravesh • Vivah • Annaprashan Ceremonies'],
+  hi: ['🪔 जय श्री लक्ष्मी नारायण 🪔', '🌺 पूजा बुकिंग खुली है • कॉल करें +91 94169 53994', '✨ कुण्डली वाचन एवं वास्तु परामर्श उपलब्ध', '🙏 हर हर महादेव', '📿 शुभ कार्यों के लिए मुहूर्त गणना', '🌸 गृह प्रवेश • विवाह • अन्नप्राशन समारोह']
+};
+
+function updateMarquee(lang) {
+  const track = document.getElementById('marquee-track');
+  const items = marqueeItems[lang];
+  const doubled = [...items, ...items];
+  track.innerHTML = doubled.map(t => `<span>${t}</span>`).join('');
+}
+updateMarquee('en');
+
+// ── NAVBAR SCROLL ──────────────────────────────
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// ── MOBILE MENU ────────────────────────────────
+function toggleMenu() {
+  document.getElementById('nav-links').classList.toggle('open');
+}
+document.querySelectorAll('#nav-links a').forEach(a => {
+  a.addEventListener('click', () => document.getElementById('nav-links').classList.remove('open'));
+});
+
+// ── SCROLL REVEAL ──────────────────────────────
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el => revealObserver.observe(el));
+
+// ── BOOKING FORM ───────────────────────────────
+function submitBooking() {
+  const name    = document.getElementById('bk-name').value.trim();
+  const phone   = document.getElementById('bk-phone').value.trim();
+  const service = document.getElementById('bk-service').value;
+  const date    = document.getElementById('bk-date').value;
+  const msg     = document.getElementById('bk-message').value.trim();
+
+  if (!name || !service) {
+    alert(currentLang === 'hi'
+      ? 'कृपया अपना नाम और सेवा चुनें।'
+      : 'Please enter your name and select a service.');
+    return;
+  }
+
+  const waMsg = encodeURIComponent(
+    `🙏 Namaste Pandit Ji,\n\n` +
+    `I would like to book: *${service}*\n\n` +
+    `👤 Name: ${name}\n` +
+    `📞 Phone: ${phone || 'Not provided'}\n` +
+    `📅 Date: ${date || 'Flexible'}\n` +
+    `💬 Message: ${msg || 'No special requirements'}\n\n` +
+    `Please confirm the appointment. Jai Shri Lakshmi Narayan 🪔`
+  );
+  window.open(`https://wa.me/919416953994?text=${waMsg}`, '_blank');
+}
+
+// ── MODAL ──────────────────────────────────────
+let currentModalService = '';
+function openBooking(service) {
+  currentModalService = service;
+  document.getElementById('modal-service-title').textContent = 'Book: ' + service;
+  document.getElementById('booking-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('booking-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function submitModal() {
+  const name  = document.getElementById('m-name').value.trim();
+  const phone = document.getElementById('m-phone').value.trim();
+  const date  = document.getElementById('m-date').value;
+  const msg   = document.getElementById('m-msg').value.trim();
+
+  if (!name) {
+    alert('Please enter your name.');
+    return;
+  }
+  const waMsg = encodeURIComponent(
+    `🙏 Namaste Pandit Ji,\n\n` +
+    `Booking Request: *${currentModalService}*\n\n` +
+    `👤 Name: ${name}\n` +
+    `📞 Phone: ${phone || 'Not provided'}\n` +
+    `📅 Date: ${date || 'Flexible'}\n` +
+    `💬 Note: ${msg || 'No special requirements'}\n\n` +
+    `Jai Shri Lakshmi Narayan 🪔`
+  );
+  window.open(`https://wa.me/919416953994?text=${waMsg}`, '_blank');
+  closeModal();
+}
+
+// ── STAGGERED CARD ANIMATIONS ──────────────────
+document.querySelectorAll('.service-card, .timing-card').forEach((card, i) => {
+  card.style.transitionDelay = `${i * 0.08}s`;
+});
+</script>
+</body>
+</html>
